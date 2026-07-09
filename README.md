@@ -1,6 +1,6 @@
 # Parameterized Synchronous FIFO with SystemVerilog Verification Environment
 
-A GitHub-quality **SystemVerilog verification environment** for a parameterized synchronous FIFO, developed as an RTL Design and Verification portfolio project.
+A **SystemVerilog verification environment** for a parameterized synchronous FIFO, developed as an RTL Design and Verification portfolio project.
 
 The project demonstrates a complete **layered verification architecture** using SystemVerilog classes, mailboxes, constrained-random stimulus, a queue-based reference model, and a self-checking scoreboard while remaining compatible with **Vivado XSim**.
 
