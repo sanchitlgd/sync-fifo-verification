@@ -1,0 +1,31 @@
+# Vivado generated files
+.cache/
+.hw/
+.ip_user_files/
+.runs/
+.sim/
+.Xil/
+
+# Vivado logs and reports
+*.jou
+*.log
+*.str
+*.pb
+*.wdb
+*.wcfg
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.backup
+
+# Operating System files
+Thumbs.db
+.DS_Store
+
+# VS Code settings (optional)
+.vscode/
+
+# Simulation waveforms
+*.vcd
+*.vpd
